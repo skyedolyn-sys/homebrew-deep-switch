@@ -10,7 +10,7 @@ cask "deep-switch" do
   # The release is Apple Silicon only (no Intel / universal build yet).
   depends_on arch: :arm64
   # Menu-bar extra + tray APIs match what we ship for; adjust if you support older.
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "deep-switch.app"
 
