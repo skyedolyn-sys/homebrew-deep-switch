@@ -1,6 +1,6 @@
 cask "deep-switch" do
-  version "0.1.0"
-  sha256 "825b4658f5efb48ec8bb566e415229359d033bb0b4b6f32aeaf2001b70246b1d"
+  version "0.1.1"
+  sha256 "db91c7acefe48dd84e9b412e24fb6925c159940d35a79a1cbdf54a9fe846bb31"
 
   url "https://github.com/skyedolyn-sys/deep-switch/releases/download/v#{version}/deep-switch_#{version}_aarch64.dmg"
   name "Deep Switch"
